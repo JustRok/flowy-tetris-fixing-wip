@@ -124,10 +124,10 @@ flowey.queued_text = [
 	// 4567890123456789012 <- 22 character limit
 	"Howdy!%1\nIt's me, FLOWEY!%1\nFLOWEY the FLOWER!",
 	"Boy, you're really\nsomething, aren't you?",
-	"You couldn't get enough\nof that old fool Sans,\nso you came back for more.",
+	"You couldn't get enough\nof me, so you came back for more.",
 	"Well I for one hate to\ndisappoint my admirers.",
 	"But I've got a different\ngame in store for you.",
 	"No more dodging those\nstupid bullets.",
-	"I'm going to give you a\ngame that requires\nactual SKILL.",
+	"I'm going to give you a\nfight that requires\nactual SKILL.",
 	"How do you feel about%1.%1.%1.%2 Tetris?"
 ]

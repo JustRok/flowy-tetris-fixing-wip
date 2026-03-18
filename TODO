@@ -1,4 +1,6 @@
 Stuff left to do:
+ * Remap Keys to make sense (Input.js)
+ * Make Input.js work
  * Mission text
  * Stage transitions (static + heal flash)
  * Backgrounds
